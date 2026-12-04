@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksnek_taiwan=self.webpackChunksnek_taiwan||[]).push([["7250"],{9550(e){e.exports=JSON.parse('{"metadata":{"permalink":"/en/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":8,"blogDescription":"Latest news, event announcements, game updates, and ecosystem milestones from SNEK Taiwan Community.","blogTitle":"Latest News"}}')}}]);

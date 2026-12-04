@@ -3,3 +3,5 @@ Allow: /
 
 # 搜尋引擎 Sitemap 指引
 Sitemap: https://www.snek.com.tw/sitemap.xml
+Sitemap: https://www.snek.com.tw/en/sitemap.xml
+Sitemap: https://www.snek.com.tw/zh-Hans/sitemap.xml
