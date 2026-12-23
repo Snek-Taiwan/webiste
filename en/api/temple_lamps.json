@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18T01:27:20Z",
+  "updatedAt": "2026-12-23T23:37:14Z",
   "lamps": [
     {
       "lamp_number": 34,
@@ -35,6 +35,13 @@
       "wish": "一燈照破千山暗，眾友同開萬貫財！",
       "lit_at": "2026-11-17T12:49:11.81795+00:00",
       "stake_address": "stake1u8suer2kzt58ad0v94d0yqy35vv4aldnu2clpmsksrmrw8cqhhy97"
+    },
+    {
+      "lamp_number": 95,
+      "nickname": "strike藍鳥",
+      "wish": "牛市快點來，天天發大財！",
+      "lit_at": "2026-12-23T12:20:22.909213+00:00",
+      "stake_address": "stake1u9a00jsgq0cl8tkwwek028f9q4wadkwhcye3cjvc9g0cztckj7zcg"
     },
     {
       "lamp_number": 100,
