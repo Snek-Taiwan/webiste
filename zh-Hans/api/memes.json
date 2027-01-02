@@ -1,5 +1,29 @@
 [
   {
+    "id": "snek_20270102_03",
+    "filename": "snek_20270102_03.webp",
+    "src": "/img/memes/snek_20270102_03.webp",
+    "date": "2027-01-02",
+    "dateShort": "01/02",
+    "yearMonth": "2027-01",
+    "format": "WEBP",
+    "isGif": false,
+    "size": "14.2 KB",
+    "mtime": 1798848000000
+  },
+  {
+    "id": "snek_20270102_01",
+    "filename": "snek_20270102_01.webp",
+    "src": "/img/memes/snek_20270102_01.webp",
+    "date": "2027-01-02",
+    "dateShort": "01/02",
+    "yearMonth": "2027-01",
+    "format": "WEBP",
+    "isGif": false,
+    "size": "93.4 KB",
+    "mtime": 1798848000000
+  },
+  {
     "id": "snek_20270101_03",
     "filename": "snek_20270101_03.webp",
     "src": "/img/memes/snek_20270101_03.webp",
